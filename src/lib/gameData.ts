@@ -1,12 +1,10 @@
-import { Sparkles, BookOpen, Gamepad2, Newspaper, Utensils, ShoppingBag, Plane, Cat, LucideIcon } from 'lucide-react';
-
 export interface Category {
   id: string;
   label: string;
   badgeClass: string;
   bgClass: string;
   textClass: string;
-  icon: LucideIcon;
+  iconName: 'Sparkles' | 'BookOpen' | 'Gamepad2' | 'Newspaper' | 'Utensils' | 'ShoppingBag' | 'Plane' | 'Cat';
   adj: string;
   noun: string;
 }
@@ -25,7 +23,7 @@ export const CATEGORIES: Record<string, Category> = {
     badgeClass: 'badge-game', 
     bgClass: 'result-bg-game',
     textClass: 'result-text-game',
-    icon: Gamepad2, 
+    iconName: 'Gamepad2', 
     adj: '승부욕 넘치는', 
     noun: '게이머' 
   },
@@ -35,7 +33,7 @@ export const CATEGORIES: Record<string, Category> = {
     badgeClass: 'badge-learning',
     bgClass: 'result-bg-learning',
     textClass: 'result-text-learning',
-    icon: BookOpen, 
+    iconName: 'BookOpen', 
     adj: '지적인', 
     noun: '척척박사' 
   },
@@ -45,7 +43,7 @@ export const CATEGORIES: Record<string, Category> = {
     badgeClass: 'badge-news',
     bgClass: 'result-bg-news',
     textClass: 'result-text-news',
-    icon: Newspaper, 
+    iconName: 'Newspaper', 
     adj: '현실적인', 
     noun: '소식통' 
   },
@@ -55,7 +53,7 @@ export const CATEGORIES: Record<string, Category> = {
     badgeClass: 'badge-sensational',
     bgClass: 'result-bg-sensational',
     textClass: 'result-text-sensational',
-    icon: Sparkles, 
+    iconName: 'Sparkles', 
     adj: '자극을 쫓는', 
     noun: '도파민 헌터' 
   },
@@ -65,7 +63,7 @@ export const CATEGORIES: Record<string, Category> = {
     badgeClass: 'badge-food',
     bgClass: 'result-bg-food',
     textClass: 'result-text-food',
-    icon: Utensils, 
+    iconName: 'Utensils', 
     adj: '배고픈', 
     noun: '미식가' 
   },
@@ -75,7 +73,7 @@ export const CATEGORIES: Record<string, Category> = {
     badgeClass: 'badge-shopping',
     bgClass: 'result-bg-shopping',
     textClass: 'result-text-shopping',
-    icon: ShoppingBag, 
+    iconName: 'ShoppingBag', 
     adj: '트렌디한', 
     noun: '지름신' 
   },
@@ -85,7 +83,7 @@ export const CATEGORIES: Record<string, Category> = {
     badgeClass: 'badge-travel',
     bgClass: 'result-bg-travel',
     textClass: 'result-text-travel',
-    icon: Plane, 
+    iconName: 'Plane', 
     adj: '자유로운', 
     noun: '모험가' 
   },
@@ -95,7 +93,7 @@ export const CATEGORIES: Record<string, Category> = {
     badgeClass: 'badge-animal',
     bgClass: 'result-bg-animal',
     textClass: 'result-text-animal',
-    icon: Cat, 
+    iconName: 'Cat', 
     adj: '다정한', 
     noun: '집사' 
   },

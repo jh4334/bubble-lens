@@ -1,4 +1,5 @@
 import { ContentItem, CATEGORIES } from '@/lib/gameData';
+import { getCategoryIcon } from '@/lib/iconUtils';
 import { useMemo } from 'react';
 
 interface ContentCardProps {
@@ -9,7 +10,7 @@ interface ContentCardProps {
 
 export const ContentCard = ({ item, onClick, disabled = false }: ContentCardProps) => {
   const category = CATEGORIES[item.cat];
-  const CatIcon = category.icon;
+  const CatIcon = getCategoryIcon(category);
   
   const viewCount = useMemo(() => Math.floor(Math.random() * 900 + 10), [item.id]);
 

@@ -1,4 +1,5 @@
 import { ContentItem, CATEGORIES } from '@/lib/gameData';
+import { getCategoryIcon } from '@/lib/iconUtils';
 import { FilterBubbleGauge } from './FilterBubbleGauge';
 import { TendencyTable } from './TendencyTable';
 import { RefreshCw, Share2, Check } from 'lucide-react';
@@ -22,7 +23,7 @@ interface ResultScreenProps {
 
 export const ResultScreen = ({ history, persona, onRestart }: ResultScreenProps) => {
   const category = CATEGORIES[persona.type];
-  const TypeIcon = category.icon;
+  const TypeIcon = getCategoryIcon(category);
   const captureRef = useRef<HTMLDivElement>(null);
   const [isCopying, setIsCopying] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -56,7 +57,7 @@ export const ResultScreen = ({ history, persona, onRestart }: ResultScreenProps)
           toast.success('클립보드에 복사되었습니다! Ctrl+V로 붙여넣기 하세요.');
           
           setTimeout(() => setCopied(false), 3000);
-        } catch (err) {
+        } catch {
           // Fallback: Download the image
           const url = URL.createObjectURL(blob);
           const a = document.createElement('a');
