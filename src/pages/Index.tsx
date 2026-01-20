@@ -1,3 +1,4 @@
+// Algorithm Literacy Game - Main Entry Point
 import { useAlgorithmGame } from '@/hooks/useAlgorithmGame';
 import { IntroScreen } from '@/components/game/IntroScreen';
 import { GameScreen } from '@/components/game/GameScreen';

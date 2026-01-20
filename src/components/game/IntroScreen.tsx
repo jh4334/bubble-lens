@@ -1,5 +1,6 @@
 import { Sparkles, ArrowRight } from 'lucide-react';
 import { CATEGORIES } from '@/lib/gameData';
+import { getCategoryIcon } from '@/lib/iconUtils';
 import { Button } from '@/components/ui/button';
 
 interface IntroScreenProps {
@@ -26,7 +27,7 @@ export const IntroScreen = ({ onStart }: IntroScreenProps) => {
        
         <div className="grid grid-cols-4 gap-2 py-4">
           {Object.values(CATEGORIES).map(c => {
-            const Icon = c.icon;
+            const Icon = getCategoryIcon(c);
             return (
               <div 
                 key={c.id} 
