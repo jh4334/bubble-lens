@@ -1,13 +1,39 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { useAlgorithmGame } from '@/hooks/useAlgorithmGame';
+import { IntroScreen } from '@/components/game/IntroScreen';
+import { GameScreen } from '@/components/game/GameScreen';
+import { ResultScreen } from '@/components/game/ResultScreen';
 
 const Index = () => {
+  const {
+    gameState,
+    clicks,
+    history,
+    feed,
+    persona,
+    startGame,
+    handleCardClick,
+  } = useAlgorithmGame();
+
+  if (gameState === 'intro') {
+    return <IntroScreen onStart={startGame} />;
+  }
+
+  if (gameState === 'finished' && persona) {
+    return (
+      <ResultScreen 
+        history={history} 
+        persona={persona} 
+        onRestart={startGame} 
+      />
+    );
+  }
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
-    </div>
+    <GameScreen 
+      feed={feed} 
+      clicks={clicks} 
+      onCardClick={handleCardClick} 
+    />
   );
 };
 

@@ -2,87 +2,109 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* AI Algorithm Literacy Game Design System
+   Clean, modern Korean educational game aesthetic */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --background: 220 14% 96%;
+    --foreground: 222 47% 11%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 222 47% 11%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 222 47% 11%;
 
-    --primary: 222.2 47.4% 11.2%;
+    --primary: 222 47% 11%;
     --primary-foreground: 210 40% 98%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 222 47% 11%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 220 14% 96%;
+    --accent-foreground: 222 47% 11%;
 
-    --destructive: 0 84.2% 60.2%;
+    --destructive: 0 84% 60%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 222 47% 11%;
 
-    --radius: 0.5rem;
+    --radius: 1rem;
+
+    /* Category Colors */
+    --cat-game: 271 81% 94%;
+    --cat-game-text: 271 81% 40%;
+    --cat-learning: 217 91% 94%;
+    --cat-learning-text: 217 91% 40%;
+    --cat-news: 220 14% 94%;
+    --cat-news-text: 220 14% 35%;
+    --cat-sensational: 0 93% 94%;
+    --cat-sensational-text: 0 84% 50%;
+    --cat-food: 25 95% 94%;
+    --cat-food-text: 25 95% 45%;
+    --cat-shopping: 330 81% 94%;
+    --cat-shopping-text: 330 81% 45%;
+    --cat-travel: 152 76% 94%;
+    --cat-travel-text: 152 76% 30%;
+    --cat-animal: 43 96% 94%;
+    --cat-animal-text: 43 96% 40%;
+
+    /* Risk Colors */
+    --risk-safe: 142 76% 36%;
+    --risk-warning: 25 95% 53%;
+    --risk-danger: 0 84% 60%;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
 
     --sidebar-background: 0 0% 98%;
-
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
     --sidebar-border: 220 13% 91%;
-
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
+    --background: 222 47% 6%;
     --foreground: 210 40% 98%;
 
-    --card: 222.2 84% 4.9%;
+    --card: 222 47% 8%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 222.2 84% 4.9%;
+    --popover: 222 47% 8%;
     --popover-foreground: 210 40% 98%;
 
     --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary-foreground: 222 47% 11%;
 
-    --secondary: 217.2 32.6% 17.5%;
+    --secondary: 217 33% 17%;
     --secondary-foreground: 210 40% 98%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
 
-    --accent: 217.2 32.6% 17.5%;
+    --accent: 217 33% 17%;
     --accent-foreground: 210 40% 98%;
 
-    --destructive: 0 62.8% 30.6%;
+    --destructive: 0 63% 31%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 213 27% 84%;
+    
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -100,6 +122,170 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Pretendard Variable', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
   }
 }
+
+@layer utilities {
+  /* Card Hover Effects */
+  .card-interactive {
+    @apply transition-all duration-300 cursor-pointer;
+  }
+
+  .card-interactive:not(.disabled):hover {
+    @apply shadow-lg -translate-y-1;
+  }
+
+  .card-interactive:not(.disabled):active {
+    @apply scale-95;
+  }
+
+  /* Category Badge Colors */
+  .badge-game {
+    background-color: hsl(var(--cat-game));
+    color: hsl(var(--cat-game-text));
+  }
+
+  .badge-learning {
+    background-color: hsl(var(--cat-learning));
+    color: hsl(var(--cat-learning-text));
+  }
+
+  .badge-news {
+    background-color: hsl(var(--cat-news));
+    color: hsl(var(--cat-news-text));
+  }
+
+  .badge-sensational {
+    background-color: hsl(var(--cat-sensational));
+    color: hsl(var(--cat-sensational-text));
+  }
+
+  .badge-food {
+    background-color: hsl(var(--cat-food));
+    color: hsl(var(--cat-food-text));
+  }
+
+  .badge-shopping {
+    background-color: hsl(var(--cat-shopping));
+    color: hsl(var(--cat-shopping-text));
+  }
+
+  .badge-travel {
+    background-color: hsl(var(--cat-travel));
+    color: hsl(var(--cat-travel-text));
+  }
+
+  .badge-animal {
+    background-color: hsl(var(--cat-animal));
+    color: hsl(var(--cat-animal-text));
+  }
+
+  /* Result Theme Backgrounds */
+  .result-bg-game { background-color: hsl(var(--cat-game)); }
+  .result-bg-learning { background-color: hsl(var(--cat-learning)); }
+  .result-bg-news { background-color: hsl(var(--cat-news)); }
+  .result-bg-sensational { background-color: hsl(var(--cat-sensational)); }
+  .result-bg-food { background-color: hsl(var(--cat-food)); }
+  .result-bg-shopping { background-color: hsl(var(--cat-shopping)); }
+  .result-bg-travel { background-color: hsl(var(--cat-travel)); }
+  .result-bg-animal { background-color: hsl(var(--cat-animal)); }
+
+  .result-text-game { color: hsl(var(--cat-game-text)); }
+  .result-text-learning { color: hsl(var(--cat-learning-text)); }
+  .result-text-news { color: hsl(var(--cat-news-text)); }
+  .result-text-sensational { color: hsl(var(--cat-sensational-text)); }
+  .result-text-food { color: hsl(var(--cat-food-text)); }
+  .result-text-shopping { color: hsl(var(--cat-shopping-text)); }
+  .result-text-travel { color: hsl(var(--cat-travel-text)); }
+  .result-text-animal { color: hsl(var(--cat-animal-text)); }
+
+  /* Risk Gauge Colors */
+  .gauge-safe { background-color: hsl(var(--risk-safe)); }
+  .gauge-warning { background-color: hsl(var(--risk-warning)); }
+  .gauge-danger { background-color: hsl(var(--risk-danger)); }
+  .text-safe { color: hsl(var(--risk-safe)); }
+  .text-warning { color: hsl(var(--risk-warning)); }
+  .text-danger { color: hsl(var(--risk-danger)); }
+
+  /* Intensity Dots */
+  .intensity-high {
+    @apply bg-red-400;
+  }
+  .intensity-normal {
+    @apply bg-gray-300;
+  }
+
+  /* Word Break for Korean */
+  .break-keep {
+    word-break: keep-all;
+  }
+}
+
+/* Animations */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounce-subtle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.5s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.4s ease-out forwards;
+}
+
+.animate-bounce-subtle {
+  animation: bounce-subtle 2s ease-in-out infinite;
+}
+
+/* Staggered card animations */
+.card-stagger {
+  opacity: 0;
+  animation: fade-in-up 0.4s ease-out forwards;
+}
+
+.card-stagger:nth-child(1) { animation-delay: 0ms; }
+.card-stagger:nth-child(2) { animation-delay: 30ms; }
+.card-stagger:nth-child(3) { animation-delay: 60ms; }
+.card-stagger:nth-child(4) { animation-delay: 90ms; }
+.card-stagger:nth-child(5) { animation-delay: 120ms; }
+.card-stagger:nth-child(6) { animation-delay: 150ms; }
+.card-stagger:nth-child(7) { animation-delay: 180ms; }
+.card-stagger:nth-child(8) { animation-delay: 210ms; }
+.card-stagger:nth-child(9) { animation-delay: 240ms; }
+.card-stagger:nth-child(10) { animation-delay: 270ms; }
+.card-stagger:nth-child(11) { animation-delay: 300ms; }
+.card-stagger:nth-child(12) { animation-delay: 330ms; }
+.card-stagger:nth-child(13) { animation-delay: 360ms; }
+.card-stagger:nth-child(14) { animation-delay: 390ms; }
+.card-stagger:nth-child(15) { animation-delay: 420ms; }
+.card-stagger:nth-child(16) { animation-delay: 450ms; }
