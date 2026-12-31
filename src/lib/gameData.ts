@@ -5,8 +5,6 @@ export interface Category {
   bgClass: string;
   textClass: string;
   iconName: 'Sparkles' | 'BookOpen' | 'Gamepad2' | 'Newspaper' | 'Utensils' | 'ShoppingBag' | 'Plane' | 'Cat';
-  adj: string;
-  noun: string;
 }
 
 export interface ContentItem {
@@ -24,8 +22,6 @@ export const CATEGORIES: Record<string, Category> = {
     bgClass: 'result-bg-game',
     textClass: 'result-text-game',
     iconName: 'Gamepad2', 
-    adj: '승부욕 넘치는', 
-    noun: '게이머' 
   },
   LEARNING: { 
     id: 'LEARNING', 
@@ -34,8 +30,6 @@ export const CATEGORIES: Record<string, Category> = {
     bgClass: 'result-bg-learning',
     textClass: 'result-text-learning',
     iconName: 'BookOpen', 
-    adj: '지적인', 
-    noun: '척척박사' 
   },
   NEWS: { 
     id: 'NEWS', 
@@ -44,8 +38,6 @@ export const CATEGORIES: Record<string, Category> = {
     bgClass: 'result-bg-news',
     textClass: 'result-text-news',
     iconName: 'Newspaper', 
-    adj: '현실적인', 
-    noun: '소식통' 
   },
   SENSATIONAL: { 
     id: 'SENSATIONAL', 
@@ -54,8 +46,6 @@ export const CATEGORIES: Record<string, Category> = {
     bgClass: 'result-bg-sensational',
     textClass: 'result-text-sensational',
     iconName: 'Sparkles', 
-    adj: '자극을 쫓는', 
-    noun: '도파민 헌터' 
   },
   FOOD: { 
     id: 'FOOD', 
@@ -64,8 +54,6 @@ export const CATEGORIES: Record<string, Category> = {
     bgClass: 'result-bg-food',
     textClass: 'result-text-food',
     iconName: 'Utensils', 
-    adj: '배고픈', 
-    noun: '미식가' 
   },
   SHOPPING: { 
     id: 'SHOPPING', 
@@ -74,8 +62,6 @@ export const CATEGORIES: Record<string, Category> = {
     bgClass: 'result-bg-shopping',
     textClass: 'result-text-shopping',
     iconName: 'ShoppingBag', 
-    adj: '트렌디한', 
-    noun: '지름신' 
   },
   TRAVEL: { 
     id: 'TRAVEL', 
@@ -84,8 +70,6 @@ export const CATEGORIES: Record<string, Category> = {
     bgClass: 'result-bg-travel',
     textClass: 'result-text-travel',
     iconName: 'Plane', 
-    adj: '자유로운', 
-    noun: '모험가' 
   },
   ANIMAL: { 
     id: 'ANIMAL', 
@@ -94,8 +78,6 @@ export const CATEGORIES: Record<string, Category> = {
     bgClass: 'result-bg-animal',
     textClass: 'result-text-animal',
     iconName: 'Cat', 
-    adj: '다정한', 
-    noun: '집사' 
   },
 };
 
