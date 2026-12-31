@@ -1,4 +1,28 @@
-# Welcome to your Lovable project
+# Bubble Lens · 내 선택이 바꾸는 추천
+
+가상 카드 10장을 차례로 고르고 같은 후보에서 선택 기록을 반영하기 전후의 추천을 비교합니다. [교사용 수업안과 예상 결과](docs/classroom.ko.md)를 참고하세요.
+
+## 로컬 실행과 검증
+
+Node.js 20 이상에서 아래 명령을 실행합니다. 시작 화면 경로는 `/`입니다.
+
+```sh
+npm ci
+npm run dev -- --host 127.0.0.1 --port 5173
+```
+
+```sh
+npm test
+npm run typecheck
+npm run lint
+npm run build
+npx playwright install chromium
+npm run test:browser
+```
+
+이미 Chromium이 있으면 설치 단계 대신 `CHROMIUM_PATH=/usr/bin/chromium npm run test:browser`처럼 실행 파일을 지정할 수 있습니다. 브라우저 검사는 배포용 빌드를 새로 만들어 임시 로컬 서버에서 두 화면 크기로 실행합니다. 시드 재현, 선택에 따른 추천 변화, 결과 이미지 다운로드, 재시작을 확인합니다.
+
+## Lovable project
 
 ## Project info
 
